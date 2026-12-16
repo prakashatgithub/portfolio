@@ -1,0 +1,12 @@
+title: Local Model Benchmark
+slug: local-model-benchmark
+order: 2
+icon: ":material/memory:"
+category: On-prem LLMs
+tagline: "Three small models compared for claims triage on hardware you control, for data that can't go to an external API."
+scenario: "Sensitive customer claims can't leave the building, so triage runs on small local models. Which one is good enough?"
+status: coming_soon   # coming_soon | in_progress | live
+youtube_url: ""
+tags: [SLM, Benchmarking, On-prem]
+uses_llm: false
+github_url: ""

@@ -1,0 +1,12 @@
+title: Fine-tuning for Extraction
+slug: fine-tuning
+order: 4
+icon: ":material/tune:"
+category: Fine-tuning
+tagline: "Structured JSON from messy claim emails and adjuster notes, with before/after metrics."
+scenario: "Pull claimant, date of loss, amounts and coverage type out of messy claim emails and adjuster notes as clean JSON."
+status: coming_soon   # coming_soon | in_progress | live
+youtube_url: ""
+tags: [Fine-tuning, JSON extraction, Evals]
+uses_llm: true
+github_url: ""

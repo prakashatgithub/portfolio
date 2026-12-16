@@ -1,0 +1,12 @@
+title: Real-time Voice FNOL
+slug: realtime-voice-fnol
+order: 5
+icon: ":material/mic:"
+category: Multimodal
+tagline: "A voice assistant for first notice of loss that captures accident details live as the caller talks."
+scenario: "A caller reports an accident; the assistant captures the details live and fills in the first notice of loss."
+status: coming_soon   # coming_soon | in_progress | live
+youtube_url: ""
+tags: [Voice, Real-time, Multimodal]
+uses_llm: true
+github_url: ""

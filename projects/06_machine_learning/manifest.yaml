@@ -1,0 +1,12 @@
+title: Machine Learning
+slug: machine-learning
+order: 6
+icon: ":material/insights:"
+category: Machine learning
+tagline: "Classic ML on claims data, with my own take on the analysis. Topic to be announced."
+scenario: ""
+status: coming_soon   # coming_soon | in_progress | live
+youtube_url: ""
+tags: [ML]
+uses_llm: false
+github_url: ""
