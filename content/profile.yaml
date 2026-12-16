@@ -12,7 +12,7 @@ summary: >-
   Each project shows the idea, the numbers and a demo you can try yourself.
 career_start: 2006-07
 links:
-  linkedin: ""   # e.g. https://www.linkedin.com/in/your-handle
+  linkedin: https://www.linkedin.com/in/psathiya/
   github: https://github.com/prakashatgithub
   resume_pdf: ""  # optional public URL to a resume PDF (leave out home address and phone)
 
