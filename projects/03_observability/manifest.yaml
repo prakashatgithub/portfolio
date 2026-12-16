@@ -1,0 +1,12 @@
+title: LLM Observability
+slug: observability
+order: 3
+icon: ":material/monitoring:"
+category: LLMOps
+tagline: "Dashboards and CI gates for the policy Q&A system: cost per query, latency and citation coverage."
+scenario: "Keep the policy Q&A system honest in production: track cost, latency and citation coverage, and block regressions in CI."
+status: coming_soon   # coming_soon | in_progress | live
+youtube_url: ""
+tags: [Evals, Dashboards, CI gates]
+uses_llm: false
+github_url: ""

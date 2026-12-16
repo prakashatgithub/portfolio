@@ -1,0 +1,14 @@
+# Project manifest: the shell reads this to list and render the project.
+# Copy this whole folder (python -m scripts.new_project ...) to start a new project.
+title: Sample Project
+slug: sample-project          # URL path, e.g. themodelportfolio.dev/sample-project
+order: 99                     # position in the sidebar
+icon: ":material/science:"    # any Material Symbols name, or an emoji
+category: Template
+tagline: "A working example of the project contract: video, idea, metrics and a live demo."
+scenario: "A ClaimPilot adjuster pastes a claim note and gets a quick triage suggestion."
+status: live                  # coming_soon | in_progress | live
+youtube_url: ""               # e.g. https://www.youtube.com/watch?v=XXXXXXXXXXX
+tags: [Template, Claude]
+uses_llm: true                # true = demo is behind the recruiter access code + budgets
+github_url: ""

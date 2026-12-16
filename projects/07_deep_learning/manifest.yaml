@@ -1,0 +1,12 @@
+title: Deep Learning
+slug: deep-learning
+order: 7
+icon: ":material/neurology:"
+category: Deep learning
+tagline: "A deep learning project on insurance data, with my own take on the analysis. Topic to be announced."
+scenario: ""
+status: coming_soon   # coming_soon | in_progress | live
+youtube_url: ""
+tags: [Deep learning]
+uses_llm: false
+github_url: ""

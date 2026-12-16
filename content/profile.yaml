@@ -1,0 +1,87 @@
+# Everything on the home page comes from this file. Edit freely; no code changes needed.
+name: Prakash Sathiyamoorthy
+role: Senior Software Engineer
+hero_tagline: I build AI that ships.
+headline: Two decades of production backend engineering, now applied to AI systems that hold up in the real world.
+location: Utah, USA
+summary: >-
+  I've spent 20 years building backend systems that real customers depend on, at SoFi,
+  Ancestry, Overstock, Blackboard and McKesson. At SoFi I integrate the insurance products,
+  so this portfolio follows one fictional insurer, ClaimPilot, through seven AI problems:
+  retrieval with citations, on-prem models, observability, fine-tuning, voice and classic ML.
+  Each project shows the idea, the numbers and a demo you can try yourself.
+career_start: 2006-07
+links:
+  linkedin: ""   # e.g. https://www.linkedin.com/in/your-handle
+  github: https://github.com/prakashatgithub
+  resume_pdf: ""  # optional public URL to a resume PDF (leave out home address and phone)
+
+focus_areas:
+  - title: Production RAG
+    text: Grounded answers with citations, and refusals when the source doesn't support an answer.
+  - title: Evaluation & observability
+    text: Cost per query, citation coverage and CI gates that block regressions.
+  - title: Models on your own hardware
+    text: Small local models for data that can't leave the building.
+  - title: Reliable backend engineering
+    text: Kotlin, Java, Spring Boot, AWS, Postgres and third-party integrations at scale.
+
+experience:
+  - company: SoFi
+    title: Senior Software Engineer
+    period: Mar 2021 – Present
+    stack: [Kotlin, Java, Spring Boot, AWS, Redis, React, Postgres]
+    highlights:
+      - Integrate third-party insurance APIs into the SoFi app.
+      - Write technical design documents for new features.
+      - Build, test and monitor features continuously against metrics.
+      - Work with third-party suppliers to resolve integration issues.
+  - company: Ancestry
+    title: Senior Software Engineer
+    period: Sep 2017 – Mar 2021
+    stack: [Java, Spring, JPA, Hibernate, Drools, Maven, Angular]
+    highlights:
+      - DNA warehouse team, owning order fulfillment and supply-chain services.
+      - Designed and maintained RESTful backend applications.
+      - Built and maintained a full-stack Angular and Spring Boot application.
+  - company: Overstock
+    title: Programmer Analyst
+    period: Jun 2013 – Sep 2017
+    stack: [Java, Spring, JPA, Hibernate, Jersey, Drools]
+    highlights:
+      - Designed and built a restriction engine that blocks products from shipping to specific locations.
+      - Designed and built an IP geolocation web service.
+      - Built cross-border integrations, delivery-time estimates and order-total calculation services.
+  - company: Blackboard
+    title: Tech Lead · Senior Software Engineer
+    period: Mar 2010 – May 2013
+    stack: [Java, Hibernate, AspectJ, ZK, Selenium, Jenkins]
+    highlights:
+      - Designed a Selenium-based test automation tool and a test management tool to run it.
+      - Built an Eclipse plugin for writing tests in the tool, and mentored QA teams on it.
+      - As tech lead, planned iterations, mentored teammates and reviewed code.
+  - company: Huawei
+    title: Senior Software Engineer
+    period: Oct 2009 – Mar 2010
+    stack: [Java, JSP, Servlets, Portlets, Hibernate]
+    highlights:
+      - Built a Java portlet application following agile practices.
+  - company: McKesson
+    title: Senior Software Engineer
+    period: Jul 2006 – Oct 2009
+    stack: [Java, JSP, Servlets, Hibernate]
+    highlights:
+      - Maintained the appointment-scheduling and surgical-manager applications used by clinicians.
+
+skills:
+  Languages: [Python, Kotlin, Java 17]
+  AI & ML: [Anthropic Claude, RAG, Embeddings, Evaluation, Fine-tuning, Streamlit]
+  Cloud & infra: [AWS (EC2, ECS, S3), Terraform, Kubernetes, Docker]
+  Backend: [Spring Boot, REST, Hibernate/JPA, Redis]
+  Data: [Postgres, MySQL, Oracle]
+  Quality: [JUnit, Mockito, Selenium, JMeter, Profiling]
+
+education:
+  - degree: B.E. Mechanical Engineering
+    school: Anna University, India
+    year: "2006"

@@ -1,0 +1,12 @@
+title: Production RAG
+slug: production-rag
+order: 1
+icon: ":material/menu_book:"
+category: RAG
+tagline: "Policy-document Q&A that cites its sources and refuses when the policy text doesn't support an answer."
+scenario: "Answers questions like “Is water damage covered under this policy?” with citations, and says so when the policy doesn't say."
+status: coming_soon   # coming_soon | in_progress | live
+youtube_url: ""
+tags: [RAG, Embeddings, Citations, Claude]
+uses_llm: true
+github_url: ""

@@ -1,0 +1,18 @@
+{
+  "headline": [
+    {"label": "Accuracy", "value": "91%", "delta": "+6 pts vs baseline", "help": "On 200 held-out claim notes"},
+    {"label": "Cost / query", "value": "$0.004"},
+    {"label": "p95 latency", "value": "1.8 s"},
+    {"label": "Refusal precision", "value": "97%"}
+  ],
+  "tables": [
+    {
+      "title": "Model comparison (sample numbers)",
+      "rows": [
+        {"model": "Baseline (keywords)", "accuracy": 0.85, "cost_per_1k": 0.0},
+        {"model": "Claude", "accuracy": 0.91, "cost_per_1k": 4.0}
+      ]
+    }
+  ],
+  "notes": "Sample numbers. Replace metrics.json with your project's real evaluation output."
+}
