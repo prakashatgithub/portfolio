@@ -1,0 +1,12 @@
+title: AI Monitoring & Costs
+slug: ai-monitoring
+order: 3
+icon: ":material/monitoring:"
+category: LLMOps
+tagline: "One place to see what every project here costs, how fast it responds and how good its answers are."
+scenario: "Seven AI projects share one budget. Track the cost, speed and quality of each, and catch a problem before a visitor does."
+status: coming_soon   # coming_soon | in_progress | live
+youtube_url: ""
+tags: [Observability, Evals, Cost tracking]
+uses_llm: false
+github_url: ""

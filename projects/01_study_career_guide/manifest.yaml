@@ -1,0 +1,12 @@
+title: Study & Career Guide
+slug: study-career-guide
+order: 1
+icon: ":material/school:"
+category: RAG
+tagline: "Helps high schoolers match their interests to majors and careers, with every answer cited to public US government data."
+scenario: "A high schooler who likes biology and drawing asks what they could study and where it could lead. The guide answers with its sources, and says so when the data doesn't cover the question."
+status: coming_soon   # coming_soon | in_progress | live
+youtube_url: ""
+tags: [RAG, Embeddings, Citations, Claude]
+uses_llm: true
+github_url: ""

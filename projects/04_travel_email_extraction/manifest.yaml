@@ -1,0 +1,12 @@
+title: Travel Email Extraction
+slug: travel-email-extraction
+order: 4
+icon: ":material/tune:"
+category: Fine-tuning
+tagline: "A model fine-tuned to turn messy travel booking emails into clean, structured trip details, measured before and after."
+scenario: "Flight, hotel and car rental confirmations all look different. Pull the dates, places, confirmation numbers and prices out of each one as clean JSON."
+status: coming_soon   # coming_soon | in_progress | live
+youtube_url: ""
+tags: [Fine-tuning, JSON extraction, Evals]
+uses_llm: true
+github_url: ""

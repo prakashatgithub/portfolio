@@ -1,6 +1,6 @@
 """Scaffold a new project folder from projects/_template.
 
-    python -m scripts.new_project 08_claims_fraud "Claims Fraud Detection" --category "Machine learning"
+    python -m scripts.new_project 08_my_project "My Project" --category "RAG"
 """
 from __future__ import annotations
 
@@ -16,7 +16,7 @@ TEMPLATE = ROOT / "projects" / "_template"
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("folder", help="folder name, e.g. 08_claims_fraud (the number sets the default order)")
+    ap.add_argument("folder", help="folder name, e.g. 08_my_project (the number sets the default order)")
     ap.add_argument("title")
     ap.add_argument("--category", default="AI")
     ap.add_argument("--tagline", default="One-line summary of the project.")
