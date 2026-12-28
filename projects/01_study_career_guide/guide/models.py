@@ -24,7 +24,7 @@ class InterestArea(StrEnum):
             "Artistic": "Creating",
             "Social": "Helping people",
             "Enterprising": "Leading and persuading",
-            "Conventional": "Organising",
+            "Conventional": "Organizing",
         }[self.value]
 
 

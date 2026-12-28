@@ -166,7 +166,7 @@
     ]
   },
   "BR-GUIDE-6": {
-    "text": "The six interest areas are: building and fixing (Realistic), investigating (Investigative), creating (Artistic), helping people (Social), leading and persuading (Enterprising), and organising (Conventional). Match strength is the average published rating of the career across the chosen areas. Ties are ordered by career name.",
+    "text": "The six interest areas are: building and fixing (Realistic), investigating (Investigative), creating (Artistic), helping people (Social), leading and persuading (Enterprising), and organizing (Conventional). Match strength is the average published rating of the career across the chosen areas. Ties are ordered by career name.",
     "tests": [
       "test_br_guide_6_average_and_tie_order"
     ]

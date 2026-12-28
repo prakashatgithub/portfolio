@@ -9,9 +9,9 @@ import streamlit as st
 _PACKAGE = "projects.01_study_career_guide.guide"  # the folder name starts with a digit, so no import statement
 _KEY = "study-career-guide:"
 EXAMPLES = (
-    "What does a marine biologist do all day?",
+    "What do zoologists do all day?",
     "How do I become an electrician?",
-    "Which careers use both art and computers?",
+    "Which jobs mix art and tech?",
 )
 
 

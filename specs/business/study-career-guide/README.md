@@ -107,7 +107,7 @@ As a visitor, I want measured results and known weaknesses, so that I can judge 
   what a student types after their visit ends.
 - **BR-GUIDE-6** The six interest areas are: building and fixing (Realistic), investigating
   (Investigative), creating (Artistic), helping people (Social), leading and persuading (Enterprising),
-  and organising (Conventional). Match strength is the average published rating of the career across the
+  and organizing (Conventional). Match strength is the average published rating of the career across the
   chosen areas. Ties are ordered by career name.
 - **BR-GUIDE-7** Pay is always shown as the published national median, with its year.
 - **BR-GUIDE-8** The published measures are: how often the right passage is found, how often statements are
