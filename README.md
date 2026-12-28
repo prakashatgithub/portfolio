@@ -1,7 +1,7 @@
 # Prakash Sathiyamoorthy · AI Portfolio
 
 A Python + Streamlit portfolio shell for **themodelportfolio.dev**. The home page shows my background and
-experience; the sidebar lists the seven **ClaimPilot** AI projects. Each project is a self-contained folder
+experience; the sidebar lists the seven AI projects. Each project is a self-contained folder
 that the shell discovers automatically, so finishing a project means dropping its folder into `projects/`
 and pushing.
 
@@ -22,7 +22,7 @@ core/                  # shared services
 views/                 # home, project template, admin console
 projects/
   _template/           # working sample project, copy this to start a new one
-  01_production_rag/ … 07_deep_learning/   # "coming soon" stubs
+  01_study_career_guide/ … 07_scan_illness_detection/   # "coming soon" stubs
 scripts/
   enroll_totp.py       # create the admin secret and QR code
   new_project.py       # scaffold a new project from the template
@@ -37,6 +37,7 @@ pip install -r requirements-dev.txt
 cp .env.example .env                       # fill in values; .env is git-ignored
 python -m scripts.enroll_totp              # scan the QR with Google Authenticator, paste the secret into .env
 set -a && source .env && set +a
+python -m scripts.fetch_embedding_model    # 67 MB search model for the study guide
 streamlit run app.py
 pytest
 ```
@@ -47,7 +48,7 @@ Set `SHOW_SAMPLE_PROJECT=true` to see the sample project as a live page.
 ## Adding a project
 
 ```bash
-python -m scripts.new_project 06_claims_fraud "Claims Fraud Detection" --category "Machine learning"
+python -m scripts.new_project 08_my_project "My Project" --category "RAG"
 ```
 
 Or replace one of the existing stub folders. Each project page follows the same four steps, and the shell renders

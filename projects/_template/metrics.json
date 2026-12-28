@@ -1,6 +1,6 @@
 {
   "headline": [
-    {"label": "Accuracy", "value": "91%", "delta": "+6 pts vs baseline", "help": "On 200 held-out claim notes"},
+    {"label": "Accuracy", "value": "91%", "delta": "+6 pts vs baseline", "help": "On 200 held-out travel messages"},
     {"label": "Cost / query", "value": "$0.004"},
     {"label": "p95 latency", "value": "1.8 s"},
     {"label": "Refusal precision", "value": "97%"}

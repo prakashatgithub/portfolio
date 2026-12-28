@@ -45,7 +45,7 @@ with st.sidebar:
     st.markdown(f'<p class="pf-side-name">{esc(prof.get("name"))}</p>'
                 f'<div class="pf-side-role">{esc(prof.get("role"))} · AI portfolio</div>', unsafe_allow_html=True)
     st.page_link(home_page, label="Home & experience", icon=":material/home:")
-    st.markdown('<div class="pf-side-section">ClaimPilot projects</div>', unsafe_allow_html=True)
+    st.markdown('<div class="pf-side-section">AI projects</div>', unsafe_allow_html=True)
     for i, p in enumerate(projects, 1):
         st.page_link(project_pages[p.slug], label=f"{i:02d}  {p.title}", icon=p.icon)
     if auth.is_admin():

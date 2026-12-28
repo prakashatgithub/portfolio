@@ -50,6 +50,7 @@ class Settings:
     daily_token_budget: int = 300_000
     daily_cost_budget_usd: float = 3.0
     max_input_chars: int = 8_000
+    max_source_chars: int = 40_000
     max_upload_mb: int = 5
 
     # --- LLM ----------------------------------------------------------------
@@ -90,6 +91,7 @@ def get_settings() -> Settings:
         daily_token_budget=_int("DAILY_TOKEN_BUDGET", 300_000),
         daily_cost_budget_usd=_float("DAILY_COST_BUDGET_USD", 3.0),
         max_input_chars=_int("MAX_INPUT_CHARS", 8_000),
+        max_source_chars=_int("MAX_SOURCE_CHARS", 40_000),
         max_upload_mb=_int("MAX_UPLOAD_MB", 5),
         anthropic_api_key=os.getenv("ANTHROPIC_API_KEY", "").strip(),
         anthropic_model=os.getenv("ANTHROPIC_MODEL", "claude-opus-5-5").strip(),

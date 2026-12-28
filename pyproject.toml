@@ -1,0 +1,31 @@
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+extend-exclude = ["specs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# Written before linting was added (CHG-0001). Remove an entry when a change touches that file.
+"core/ui.py" = ["E501"]
+"core/usage.py" = ["UP017"]
+"scripts/new_project.py" = ["B023"]
+"views/admin.py" = ["UP017"]
+"views/home.py" = ["E501"]
+
+[tool.mypy]
+python_version = "3.13"
+explicit_package_bases = true
+namespace_packages = true
+mypy_path = "."
+check_untyped_defs = true
+warn_unused_ignores = true
+
+[[tool.mypy.overrides]]
+module = ["openpyxl.*", "fastembed.*", "qrcode.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

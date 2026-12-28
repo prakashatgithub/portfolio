@@ -1,0 +1,12 @@
+title: Scan Illness Detection
+slug: scan-illness-detection
+order: 7
+icon: ":material/radiology:"
+category: Deep learning
+tagline: "A deep learning model that looks for signs of illness in medical scans and says when it isn't sure. A demo, not a diagnosis."
+scenario: "Given a scan from a public, labeled image set, the model gives its finding, shows which part of the image it relied on, and says “not sure” when it should. For demonstration only, not medical advice."
+status: coming_soon   # coming_soon | in_progress | live
+youtube_url: ""
+tags: [Deep learning, Computer vision, Explainability]
+uses_llm: false
+github_url: ""

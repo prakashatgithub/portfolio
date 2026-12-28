@@ -5,7 +5,8 @@ venv/
 .env
 .env.*
 !.env.example
-data/
+/data/
+models/
 *.png.secret
 .pytest_cache/
 .DS_Store

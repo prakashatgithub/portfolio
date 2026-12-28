@@ -1,0 +1,8 @@
+openapi: 3.1.0
+info:
+  title: AI portfolio site
+  version: 1.0.0
+  description: >-
+    The site has no HTTP API. It is a server-rendered Streamlit app, and components call each other
+    as Python functions (see ARCHITECTURE.md §5). If a change adds an endpoint, it is defined here first.
+paths: {}

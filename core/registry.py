@@ -27,6 +27,8 @@ class Project:
     tags: list[str] = field(default_factory=list)
     uses_llm: bool = False
     github_url: str = ""
+    spec: str = ""  # folder in specs/business; shows the "How it was built" section
+    change: str = ""  # change spec that built it, e.g. 0001-initial
 
     @property
     def is_live(self) -> bool:
@@ -45,11 +47,17 @@ class Project:
         except ValueError:
             return {}
 
+    def trace(self) -> dict[str, dict]:
+        """Spec items and the tests that check them, written by scripts/trace_specs.py."""
+        text = self.read_text("trace.json")
+        return json.loads(text) if text else {}
+
     def load_module(self) -> ModuleType | None:
         page = self.path / "page.py"
         if not page.exists():
             return None
         spec = importlib.util.spec_from_file_location(f"projects.{self.slug}.page", page)
+        assert spec is not None  # the file exists and ends in .py
         module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)  # type: ignore[union-attr]
         return module
