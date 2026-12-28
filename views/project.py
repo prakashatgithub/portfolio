@@ -38,7 +38,7 @@ def _render_metrics(metrics: dict) -> None:
 def render(project: Project) -> None:
     tags = "".join(f'<span class="pf-badge">{esc(t)}</span>' for t in project.tags)
     st.markdown(
-        f'<div class="pf-eyebrow">{esc(project.category)} · ClaimPilot</div>'
+        f'<div class="pf-eyebrow">{esc(project.category)}</div>'
         f'<h1 style="margin:.3rem 0 .4rem">{esc(project.title)}</h1>'
         f'<p class="pf-muted" style="font-size:1.08rem;max-width:860px">{esc(project.tagline)}</p>'
         f"{status_badge(project.status)}{tags}",

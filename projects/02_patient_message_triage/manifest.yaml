@@ -1,0 +1,12 @@
+title: Patient Message Triage
+slug: patient-message-triage
+order: 2
+icon: ":material/forum:"
+category: Local models
+tagline: "Small models that sort patient messages on local hardware, so private health details never go to an outside API."
+scenario: "A clinic's inbox mixes refill requests, appointment changes and urgent symptoms. Small local models sort the messages without sending them outside. Which one is good enough?"
+status: coming_soon   # coming_soon | in_progress | live
+youtube_url: ""
+tags: [SLM, Benchmarking, Privacy]
+uses_llm: false
+github_url: ""

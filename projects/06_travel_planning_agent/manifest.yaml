@@ -1,0 +1,12 @@
+title: Travel Planning Agent
+slug: travel-planning-agent
+order: 6
+icon: ":material/travel_explore:"
+category: Agents
+tagline: "Plans a whole trip, replans when something changes, and asks for approval before booking. Runs on simulated travel data."
+scenario: "A family wants a week away on a fixed budget. The agent searches flights, hotels and cars, builds an itinerary and checks it. Then a flight is canceled, and it has to replan."
+status: coming_soon   # coming_soon | in_progress | live
+youtube_url: ""
+tags: [Agents, Tool use, Planning, Claude]
+uses_llm: true
+github_url: ""
