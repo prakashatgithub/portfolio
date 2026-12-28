@@ -1,0 +1,12 @@
+title: Voice Travel Assistant
+slug: voice-travel-assistant
+order: 5
+icon: ":material/mic:"
+category: Voice
+tagline: "A travel assistant you talk to, which listens and answers in real time."
+scenario: "A traveler with their hands full asks about their trip out loud and gets a spoken answer."
+status: coming_soon   # coming_soon | in_progress | live
+youtube_url: ""
+tags: [Voice, Real-time, Multimodal]
+uses_llm: true
+github_url: ""

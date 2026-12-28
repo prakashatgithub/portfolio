@@ -21,9 +21,9 @@ from __future__ import annotations
 import streamlit as st
 
 KEYWORDS = {
-    "Auto": ["car", "vehicle", "collision", "rear-ended", "windshield"],
-    "Property": ["water", "roof", "fire", "flood", "burst pipe", "storm"],
-    "Liability": ["slipped", "injured", "lawsuit", "third party"],
+    "Flights": ["flight", "airline", "boarding", "layover", "baggage"],
+    "Hotels": ["hotel", "room", "check-in", "checkout", "reservation"],
+    "Car rental": ["rental car", "pickup", "driver", "mileage"],
 }
 
 
@@ -36,19 +36,19 @@ def keyword_triage(note: str) -> str:
 
 def render_demo(ctx) -> None:
     note = st.text_area(
-        "Claim note",
-        "Customer reports a burst pipe in the upstairs bathroom; water came through the kitchen ceiling.",
+        "Travel message",
+        "My flight was canceled and the airline moved me to tomorrow. Can I still make my layover?",
         max_chars=ctx.settings.max_input_chars,
     )
     c1, c2 = st.columns(2)
     if c1.button("Keyword baseline (free)"):
-        st.success(f"Line of business: **{keyword_triage(note)}**")
+        st.success(f"Team: **{keyword_triage(note)}**")
     if c2.button("Ask Claude", type="primary"):
         with st.spinner("Thinking…"):
             res = ctx.complete(
-                [{"role": "user", "content": f"Claim note:\n{note}"}],
-                system="You triage insurance claims. Reply with the line of business (Auto, Property, "
-                       "Liability or Unclear) and one sentence of reasoning.",
+                [{"role": "user", "content": f"Travel message:\n{note}"}],
+                system="You sort travel support messages. Reply with the team (Flights, Hotels, "
+                       "Car rental or Unclear) and one sentence of reasoning.",
                 max_tokens=300,
             )
         if res:

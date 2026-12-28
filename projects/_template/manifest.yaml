@@ -6,7 +6,7 @@ order: 99                     # position in the sidebar
 icon: ":material/science:"    # any Material Symbols name, or an emoji
 category: Template
 tagline: "A working example of the project contract: video, idea, metrics and a live demo."
-scenario: "A ClaimPilot adjuster pastes a claim note and gets a quick triage suggestion."
+scenario: "A traveler pastes a message and gets a quick suggestion of which team should handle it."
 status: live                  # coming_soon | in_progress | live
 youtube_url: ""               # e.g. https://www.youtube.com/watch?v=XXXXXXXXXXX
 tags: [Template, Claude]

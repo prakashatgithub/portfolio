@@ -50,7 +50,7 @@ def render(projects: list[Project], pages: dict) -> None:
     stats = [
         (f"{_years_since(p.get('career_start', '2006-07'))}+", "years shipping production software"),
         (str(len(p.get("experience", []))), "companies, from healthcare to fintech"),
-        (str(len(projects)), "AI projects on one insurance use case"),
+        (str(len(projects)), "AI projects, from RAG to deep learning"),
         (str(live), "live demos you can try"),
     ]
     st.markdown('<div class="pf-stats">' + "".join(
@@ -67,7 +67,7 @@ def render(projects: list[Project], pages: dict) -> None:
             + "</div>", unsafe_allow_html=True)
 
     st.markdown('<a id="projects"></a>', unsafe_allow_html=True)
-    section_header("ClaimPilot", "Seven AI projects, one insurance company")
+    section_header("Projects", "Seven AI projects in education, healthcare and travel")
     cols = st.columns(3)
     for i, pr in enumerate(projects):
         with cols[i % 3]:
