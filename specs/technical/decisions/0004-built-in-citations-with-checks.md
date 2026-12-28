@@ -2,7 +2,7 @@
 
 | Status | Date | Change |
 |--------|------|--------|
-| Proposed | 2026-12-28 | CHG-0001 |
+| Accepted | 2026-12-28 | CHG-0001 |
 
 ## Context
 Asking a model to type its own reference numbers lets it cite something that doesn't exist or doesn't match.

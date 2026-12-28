@@ -2,7 +2,7 @@
 
 | Status | Author | Date | Implemented in |
 |--------|--------|------|----------------|
-| Draft | Prakash (drafted by Claude) | 2026-12-28 | |
+| Approved | Prakash (drafted by Claude) | 2026-12-28 | |
 
 ## Why
 This is the first of seven portfolio projects. It should show that Prakash can ship a question-answering
@@ -17,7 +17,7 @@ made with spec-driven development in this repository.
 | ARCHITECTURE §5: guide, guide-build, guide-eval | add | New components |
 | ARCHITECTURE §5: core/llm | modify | Return citations, accept source passages, limit visitor text and passages separately, accept an effort level |
 | ARCHITECTURE §5: views/project | modify | "How it was built" section (AC-GUIDE-6.3) |
-| ADR-0002 to ADR-0005 | add | Proposed; accepted when this change is approved |
+| ADR-0002 to ADR-0005 | add | Accepted with this change |
 | openapi | none | The site has no HTTP API |
 
 ## Removals
@@ -25,7 +25,7 @@ None.
 
 ## Specs to update
 - [ ] business/README.md: set FEAT-GUIDE to `Live`
-- [ ] ADR-0002 to ADR-0005: set to `Accepted` on approval
+- [x] ADR-0002 to ADR-0005: set to `Accepted` on approval
 - [ ] SECURITY.md: record measured values beside the NFR targets
 - [ ] Mark this change `Implemented`
 
@@ -49,5 +49,4 @@ None.
 - Changes to the home page, admin console or access codes.
 
 ## Open questions
-- TBD: Should the project page show the spec to visitors? Proposed: yes. If no, AC-GUIDE-6.3 and the
-  views/project change are dropped.
+None. Prakash approved this change on 2026-12-28, including showing the spec on the project page (AC-GUIDE-6.3).

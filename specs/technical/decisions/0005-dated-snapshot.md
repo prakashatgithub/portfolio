@@ -2,7 +2,7 @@
 
 | Status | Date | Change |
 |--------|------|--------|
-| Proposed | 2026-12-28 | CHG-0001 |
+| Accepted | 2026-12-28 | CHG-0001 |
 
 ## Context
 The sources change about once a year. Fetching them live would make answers slow, unrepeatable and dependent on

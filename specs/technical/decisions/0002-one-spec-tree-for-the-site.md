@@ -2,7 +2,7 @@
 
 | Status | Date | Change |
 |--------|------|--------|
-| Proposed | 2026-12-28 | CHG-0001 |
+| Accepted | 2026-12-28 | CHG-0001 |
 
 ## Context
 The repository holds one site with seven projects. They share the shell, the budgets and the deployment, but

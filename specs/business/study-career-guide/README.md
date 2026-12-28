@@ -2,7 +2,7 @@
 
 | ID | Status | Owner | Last change |
 |----|--------|-------|-------------|
-| FEAT-GUIDE | Draft | Prakash | CHG-0001 |
+| FEAT-GUIDE | Approved | Prakash | CHG-0001 |
 
 ## Purpose
 Help a US high schooler get from "I like these things" to careers and majors worth looking into,
@@ -125,7 +125,7 @@ As a visitor, I want measured results and known weaknesses, so that I can judge 
 - Languages other than English.
 
 ## Open questions
-- TBD: Should the project page show this spec to visitors (AC-GUIDE-6.3)? Proposed: yes.
+None.
 
 ## Related
 - NFR-1 to NFR-7 in `technical/SECURITY.md`

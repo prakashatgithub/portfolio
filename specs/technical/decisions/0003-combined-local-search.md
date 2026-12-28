@@ -2,7 +2,7 @@
 
 | Status | Date | Change |
 |--------|------|--------|
-| Proposed | 2026-12-28 | CHG-0001 |
+| Accepted | 2026-12-28 | CHG-0001 |
 
 ## Context
 Students write "work with animals" while sources say "veterinary technologists". Keyword search misses that, and
