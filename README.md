@@ -37,6 +37,7 @@ pip install -r requirements-dev.txt
 cp .env.example .env                       # fill in values; .env is git-ignored
 python -m scripts.enroll_totp              # scan the QR with Google Authenticator, paste the secret into .env
 set -a && source .env && set +a
+python -m scripts.fetch_embedding_model    # 67 MB search model for the study guide
 streamlit run app.py
 pytest
 ```

@@ -40,7 +40,7 @@
 ### Major
 | Field | Type | Rules |
 |-------|------|-------|
-| cip_code | text | PK, 6-digit 2020 CIP |
+| cip_code | text | PK, 6-digit 2020 CIP. Series that aren't college majors are left out (basic skills, leisure, high school diplomas, medical residencies) |
 | title, definition | text | required |
 
 ### CareerMajor

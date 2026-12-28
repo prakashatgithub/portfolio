@@ -87,7 +87,8 @@ projects/01_study_career_guide/        *(CHG-0001)*
 Rules:
 - Project folders map 1:1 to `specs/business/<feature>`.
 - `page.py` holds no business rules. `guide/` does not import Streamlit.
-- Projects never call a model except through `ctx.complete`.
+- Projects never call a model except through `ctx.complete`. The one exception is guide-eval, an offline tool
+  that uses `core.llm.send` and prints a cost estimate first.
 
 ## 7. Cross-cutting concerns
 - **Configuration:** environment variables only, read in `core/config.py`, documented in `.env.example`.

@@ -109,9 +109,8 @@ def test_run_case_measures_one_question(store, search, monkeypatch):
 
 
 def test_judge_must_rate_every_statement(store, search, monkeypatch):
-    reply = load("guide.checks").check_answer(
-        [TextSegment("Cloud shepherds guide clouds.", (run.llm.CitedSpan(1, store.passages[1].text.split(". ")[0] + "."),))],
-        store.passages)  # fmt: skip
+    span = run.llm.CitedSpan(1, store.passages[1].text.split(". ")[0] + ".")
+    reply = load("guide.checks").check_answer([TextSegment("They guide clouds.", (span,))], store.passages)
     monkeypatch.setattr(run.llm, "send", lambda *a, **k: LLMResult("looks fine", "fake", 1, 1, 0, "end_turn", []))
     with pytest.raises(RuntimeError, match="every statement"):
         run.judge(reply)

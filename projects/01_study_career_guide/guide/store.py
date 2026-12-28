@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import sqlite3
+from contextlib import closing
 from pathlib import Path
 
 import numpy as np
@@ -22,7 +23,7 @@ class Store:
             raise SnapshotError("The guide's data snapshot is missing.")
         self._uri = f"file:{path.resolve()}?mode=ro&immutable=1"
         try:
-            with self.connect() as db:
+            with closing(self.connect()) as db:
                 self._load(db)
         except sqlite3.DatabaseError as exc:
             raise SnapshotError("The guide's data snapshot can't be read.") from exc
