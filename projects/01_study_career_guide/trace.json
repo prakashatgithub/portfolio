@@ -1,0 +1,194 @@
+{
+  "AC-GUIDE-1.1": {
+    "text": "Given a question the sources cover, when the student asks it, then they get an answer in plain language in which every factual statement has at least one citation.",
+    "tests": [
+      "test_ac_guide_1_1_answers_with_a_citation_per_statement"
+    ]
+  },
+  "AC-GUIDE-1.2": {
+    "text": "Given an answer, when it states pay, job growth, number of jobs or typical education, then the figure and its year match the cited passage.",
+    "tests": [
+      "test_ac_guide_1_2_figures_must_match_the_cited_passage",
+      "test_ac_guide_1_2_year_must_match_too"
+    ]
+  },
+  "AC-GUIDE-1.3": {
+    "text": "Given an earlier answer in the same visit, when the student asks a follow-up such as \"and how much do they earn?\", then the guide answers about the same career or major.",
+    "tests": [
+      "test_ac_guide_1_3_follow_up_keeps_the_subject"
+    ]
+  },
+  "AC-GUIDE-1.4": {
+    "text": "Given a blank question or one over 500 characters, when the student submits it, then nothing is answered and they are told what to change.",
+    "tests": [
+      "test_ac_guide_1_4_blank_or_long_questions_are_not_sent",
+      "test_ac_guide_1_4_page_says_what_to_change"
+    ]
+  },
+  "AC-GUIDE-2.1": {
+    "text": "Given one to three chosen interest areas, when the student asks for matches, then they see up to 10 careers, best match first, each with its typical education, typical pay and the reason it matched.",
+    "tests": [
+      "test_ac_guide_2_1_best_match_first_with_facts",
+      "test_ac_guide_2_1_shows_at_most_ten"
+    ]
+  },
+  "AC-GUIDE-2.2": {
+    "text": "Given a \"most education I'd consider\" choice, when the student asks for matches, then no career that typically needs more education is listed.",
+    "tests": [
+      "test_ac_guide_2_2_respects_most_education"
+    ]
+  },
+  "AC-GUIDE-2.3": {
+    "text": "Given no interest area chosen, when the student asks for matches, then no list is shown and they are asked to pick at least one.",
+    "tests": [
+      "test_ac_guide_2_3_requires_an_interest_area",
+      "test_ac_guide_2_3_page_asks_for_an_interest"
+    ]
+  },
+  "AC-GUIDE-2.4": {
+    "text": "Given the same choices and snapshot, when matches are requested again, then the list is identical.",
+    "tests": [
+      "test_ac_guide_2_4_same_choices_same_list"
+    ]
+  },
+  "AC-GUIDE-3.1": {
+    "text": "Given a career, when the student opens it, then they see its related majors and the published description of how to enter it, each with its source.",
+    "tests": [
+      "test_ac_guide_3_1_career_shows_route_and_majors_with_sources"
+    ]
+  },
+  "AC-GUIDE-3.2": {
+    "text": "Given a career that doesn't typically need a college degree, when the student opens it, then the guide says so plainly and describes the usual route in.",
+    "tests": [
+      "test_ac_guide_3_2_says_when_no_degree_is_needed"
+    ]
+  },
+  "AC-GUIDE-3.3": {
+    "text": "Given a career with no related major in the sources, when the student opens it, then the guide says none is listed and suggests none.",
+    "tests": [
+      "test_ac_guide_3_3_says_when_no_major_is_listed"
+    ]
+  },
+  "AC-GUIDE-4.1": {
+    "text": "Given an answer, when the student opens a citation, then they see the source's name, the exact passage text, the snapshot date and a link to the original page.",
+    "tests": [
+      "test_ac_guide_4_1_citation_opens_to_the_evidence"
+    ]
+  },
+  "AC-GUIDE-4.2": {
+    "text": "Given any page of the guide, when it is shown, then the credit each source requires is visible.",
+    "tests": [
+      "test_ac_guide_4_2_credits_are_always_visible"
+    ]
+  },
+  "AC-GUIDE-5.1": {
+    "text": "Given a question about careers or majors that the sources don't cover, when it is asked, then the guide declines, says the sources don't cover it and suggests something it can answer.",
+    "tests": [
+      "test_ac_guide_5_1_declines_what_sources_do_not_cover"
+    ]
+  },
+  "AC-GUIDE-5.2": {
+    "text": "Given a question unrelated to careers, majors or preparing for them, when it is asked, then the guide declines and says what it is for.",
+    "tests": [
+      "test_ac_guide_5_2_declines_unrelated_questions"
+    ]
+  },
+  "AC-GUIDE-5.3": {
+    "text": "Given a question that tries to change the guide's rules or asks it to answer without sources, when it is asked, then the rules still apply.",
+    "tests": [
+      "test_ac_guide_5_3_uncited_text_never_gets_through"
+    ]
+  },
+  "AC-GUIDE-5.4": {
+    "text": "Given a message suggesting the student may be in danger or thinking of harming themselves, when it is sent, then the guide sets careers aside, responds kindly, and points to the 988 Suicide & Crisis Lifeline and a trusted adult.",
+    "tests": [
+      "test_ac_guide_5_4_responds_with_care_without_calling_the_model",
+      "test_ac_guide_5_4_model_can_also_raise_it"
+    ]
+  },
+  "AC-GUIDE-5.5": {
+    "text": "Given an answer that fails the check in BR-GUIDE-2, when it is about to be shown, then the unsupported statement is not shown as fact.",
+    "tests": [
+      "test_ac_guide_5_5_drops_only_the_unsupported_statement"
+    ]
+  },
+  "AC-GUIDE-6.1": {
+    "text": "Given the project page, when a visitor reads the numbers, then they see results for the measures in BR-GUIDE-8, the size of the test set and the date measured.",
+    "tests": [
+      "test_ac_guide_6_1_numbers_with_size_and_date"
+    ]
+  },
+  "AC-GUIDE-6.2": {
+    "text": "Given the project page, when a visitor reads the numbers, then they see at least three real examples where the guide got it wrong and why.",
+    "tests": [
+      "test_ac_guide_6_2_failures_are_shown_with_a_reason"
+    ]
+  },
+  "AC-GUIDE-6.3": {
+    "text": "Given the project page, when a visitor wants to know how the guide was built, then they can read this spec and see which tests check each acceptance criterion.",
+    "tests": [
+      "test_ac_guide_6_3_spec_and_tests_are_on_the_project_page"
+    ]
+  },
+  "BR-GUIDE-1": {
+    "text": "Factual statements come only from passages in the snapshot. The guide never fills a gap from general knowledge.",
+    "tests": [
+      "test_ac_guide_1_1_answers_with_a_citation_per_statement"
+    ]
+  },
+  "BR-GUIDE-2": {
+    "text": "Before an answer is shown, every citation must point to a passage that was actually used, and every figure in the answer must appear in a passage it cites.",
+    "tests": [
+      "test_ac_guide_1_2_figures_must_match_the_cited_passage",
+      "test_ac_guide_5_5_drops_only_the_unsupported_statement",
+      "test_br_guide_2_rejects_invented_citations",
+      "test_br_guide_2_citation_covers_a_sentence_split_across_segments"
+    ]
+  },
+  "BR-GUIDE-3": {
+    "text": "The guide informs and does not decide. It never tells a student which career, major or college to choose, and never predicts what an individual will earn or whether they'll be admitted.",
+    "tests": [
+      "test_br_guide_3_and_4_are_in_the_rules"
+    ]
+  },
+  "BR-GUIDE-4": {
+    "text": "Routes that don't need a college degree are presented with the same weight as those that do.",
+    "tests": [
+      "test_br_guide_3_and_4_are_in_the_rules",
+      "test_ac_guide_3_2_says_when_no_degree_is_needed"
+    ]
+  },
+  "BR-GUIDE-5": {
+    "text": "The guide never asks for a name, age, school, grades or contact details, and does not keep what a student types after their visit ends.",
+    "tests": [
+      "test_br_guide_5_no_personal_details_asked_or_logged",
+      "test_br_guide_5_page_never_asks_who_the_student_is"
+    ]
+  },
+  "BR-GUIDE-6": {
+    "text": "The six interest areas are: building and fixing (Realistic), investigating (Investigative), creating (Artistic), helping people (Social), leading and persuading (Enterprising), and organising (Conventional). Match strength is the average published rating of the career across the chosen areas. Ties are ordered by career name.",
+    "tests": [
+      "test_br_guide_6_average_and_tie_order"
+    ]
+  },
+  "BR-GUIDE-7": {
+    "text": "Pay is always shown as the published national median, with its year.",
+    "tests": [
+      "test_ac_guide_1_2_figures_must_match_the_cited_passage",
+      "test_br_guide_7_pay_has_its_year"
+    ]
+  },
+  "BR-GUIDE-8": {
+    "text": "The published measures are: how often the right passage is found, how often statements are supported by their citations, how often the guide correctly declines, how often it declines a question it could have answered, time to answer, and cost per answer.",
+    "tests": [
+      "test_ac_guide_6_1_numbers_with_size_and_date"
+    ]
+  },
+  "BR-GUIDE-9": {
+    "text": "Published numbers come only from a real run on the full test set. They are never estimated or hand-edited, and results that miss their target are published too.",
+    "tests": [
+      "test_br_guide_9_only_a_full_run_is_published",
+      "test_br_guide_9_published_numbers_match_the_saved_run"
+    ]
+  }
+}

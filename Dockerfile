@@ -8,6 +8,10 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install -r requirements.txt
 
+# Search model for the study guide (ADR-0003). Its own layer, so code changes don't download it again.
+COPY scripts/__init__.py scripts/fetch_embedding_model.py scripts/
+RUN python -m scripts.fetch_embedding_model
+
 COPY . .
 RUN useradd --create-home appuser && mkdir -p /app/data && chown -R appuser /app
 USER appuser

@@ -3,3 +3,5 @@ pyotp==2.12.5
 qrcode[pil]==8.3
 anthropic==2.21.0
 PyYAML==6.0.5
+fastembed==0.10.0
+numpy==2.6.0

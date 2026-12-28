@@ -1,0 +1,24 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+      - run: ruff format --check projects/01_study_career_guide scripts/trace_specs.py scripts/fetch_embedding_model.py tests/guide tests/test_llm.py
+      - run: mypy core scripts
+      - run: mypy projects/01_study_career_guide/guide
+      - run: python -m scripts.trace_specs --check
+      - run: pytest --cov=core --cov=projects --cov-report=term

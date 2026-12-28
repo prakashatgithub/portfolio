@@ -6,7 +6,8 @@ def test_discovers_seven_projects_in_order():
     assert [p.order for p in projects] == list(range(1, 8))
     assert projects[0].slug == "study-career-guide"
     assert len({p.slug for p in projects}) == 7
-    assert all(p.status == "coming_soon" for p in projects)
+    assert projects[0].status in {"in_progress", "live"}
+    assert all(p.status == "coming_soon" for p in projects[1:])
 
 
 def test_template_only_when_requested():

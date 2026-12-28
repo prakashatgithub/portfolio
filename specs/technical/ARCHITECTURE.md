@@ -79,8 +79,9 @@ projects/01_study_career_guide/        *(CHG-0001)*
     answer.py        prompt, model call, decline
     checks.py        BR-GUIDE-2
     interests.py     BR-GUIDE-6
-  build/             guide-build, run offline
-  eval/              test set and runner
+    embedding.py, text.py
+    build/           guide-build, run offline
+    eval/            test set and runner
   data/guide.sqlite  snapshot
 ```
 Rules:
